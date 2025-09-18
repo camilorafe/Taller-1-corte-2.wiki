@@ -35,4 +35,3 @@ erDiagram
         int id
         string descripcion
     }
-[Anterior: Operaciones](Operaciones) | [Volver al índice](Home) | [Siguiente: Conclusiones](Conclusiones)
